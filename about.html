@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ผู้จัดทำ</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Mali',cursive;
+background:linear-gradient(135deg,#6a11cb,#2575fc,#00c6ff);
+color:white;
+overflow-x:hidden;
+}
+
+/* ดาวพื้นหลัง */
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background-image:radial-gradient(white 1px,transparent 1px);
+background-size:45px 45px;
+opacity:.2;
+pointer-events:none;
+}
+
+/* แบนเนอร์ */
+.banner{
+background:linear-gradient(90deg,#6a11cb,#2575fc);
+padding:45px;
+text-align:center;
+}
+
+.banner h1{
+font-size:50px;
+text-shadow:0 0 20px cyan;
+}
+
+/* เมนู */
+.menu{
+display:flex;
+justify-content:center;
+gap:15px;
+padding:20px;
+background:rgba(0,0,0,.4);
+backdrop-filter:blur(10px);
+flex-wrap:wrap;
+}
+
+.menu a{
+padding:12px 22px;
+text-decoration:none;
+color:white;
+background:linear-gradient(135deg,#ff6ec4,#7873f5);
+border-radius:15px;
+font-weight:bold;
+transition:.3s;
+}
+
+.menu a:hover{
+transform:translateY(-5px) scale(1.08);
+background:linear-gradient(135deg,#ff4fa3,#5b4bff);
+box-shadow:0 0 20px #ff66cc;
+}
+
+/* การ์ด */
+.profile{
+display:flex;
+justify-content:center;
+padding:60px 20px;
+}
+
+.card{
+width:420px;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(12px);
+border-radius:25px;
+padding:30px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,.4);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.03);
+}
+
+.card img{
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid white;
+box-shadow:0 0 20px white;
+transition:.4s;
+}
+
+.card img:hover{
+transform:scale(1.08);
+}
+
+.card h2{
+margin-top:20px;
+font-size:32px;
+text-shadow:0 0 10px cyan;
+}
+
+.card p{
+margin-top:15px;
+font-size:18px;
+line-height:1.8;
+}
+
+/* ปุ่ม */
+.btn{
+margin-top:25px;
+display:inline-block;
+padding:14px 30px;
+background:linear-gradient(135deg,#ff6ec4,#7873f5);
+color:white;
+text-decoration:none;
+border-radius:15px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+box-shadow:0 0 20px #ff66cc;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+background:rgba(0,0,0,.3);
+font-size:18px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="banner">
+<h1>👤 ผู้จัดทำเว็บไซต์ 👤</h1>
+</div>
+
+<div class="profile">
+
+<div class="card">
+
+<img src="IMG_20260512_221443_778.webp" alt="Profile">
+
+<h2>ธรรศพงศ์ แก้วบุญ</h2>
+
+<p>
+รหัสนักศึกษา : 68219010021<br>
+สาขา : เทคโนโลยีสารสนเทศ<br><br>
+
+ผู้จัดทำเว็บไซต์แนะนำอนิเมะ<br>
+ชื่นชอบการเขียนเว็บไซต์ HTML และ CSS<br>
+รวมถึงการรับชมอนิเมะหลากหลายแนว เช่น<br>
+⚔️ แอ็กชัน<br>
+💕 โรแมนติก / เลิฟคอมเมดี้<br>
+🧙 แฟนตาซี
+</p>
+
+<a href="index.html" class="btn">⬅ กลับหน้าหลัก</a>
+
+</div>
+
+</div>
+
+<footer>
+
+เว็บไซต์แนะนำอนิเมะ © 2026<br>
+จัดทำโดย ธรรศพงศ์ แก้วบุญ
+
+</footer>
+
+</body>
+</html>
